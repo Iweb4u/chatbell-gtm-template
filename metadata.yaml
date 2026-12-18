@@ -1,0 +1,6 @@
+homepage: "https://chatbell.io/en/"
+documentation: "https://chatbell.io/en/google-tag-manager/"
+versions:
+  # Latest version
+  - sha: 62f73e763afb4a1b9c2fe45676edb05694e422bf
+    changeNotes: Initial release.
